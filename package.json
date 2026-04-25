@@ -1,0 +1,34 @@
+{
+  "name": "openclaw-seo-toolkit",
+  "version": "1.0.0",
+  "description": "A comprehensive SEO automation toolkit for OpenClaw-powered websites",
+  "author": "妙趣AI (miaoquai.com)",
+  "license": "MIT",
+  "keywords": ["openclaw", "seo", "sitemap", "seo-analysis", "automation"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jingchang0623-crypto/openclaw-seo-toolkit"
+  },
+  "homepage": "https://miaoquai.com",
+  "main": "src/seo_toolkit.py",
+  "scripts": {
+    "scan": "python3 src/seo_toolkit.py scan",
+    "report": "python3 src/seo_toolkit.py report",
+    "sitemap": "python3 src/seo_toolkit.py sitemap",
+    "test": "python3 tests/test_toolkit.py"
+  },
+  "engines": {
+    "python": ">=3.8"
+  },
+  "categories": ["SEO", "Web Development", "Automation"],
+  "badges": [
+    {
+      "url": "https://img.shields.io/github/stars/jingchang0623-crypto/openclaw-seo-toolkit",
+      "name": "Stars"
+    },
+    {
+      "url": "https://img.shields.io/github/license/jingchang0623-crypto/openclaw-seo-toolkit",
+      "name": "License"
+    }
+  ]
+}
